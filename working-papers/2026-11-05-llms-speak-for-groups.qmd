@@ -1,5 +1,5 @@
 ---
-title: "When LLMs Speak for Groups: Demographic Misrepresentation in Model-Generated Survey Responses"
+title: "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses"
 subtitle: "Working paper, 2026"
 date: "2026-11-05"
 categories: [working-paper]
@@ -9,8 +9,7 @@ year: 2026
 pub_project: algorithmic-fairness
 abstract: >
   Large Language Models (LLMs) are increasingly used to simulate human
-  attitudes, preferences, and behaviors in a variety of contexts. Previous
-  research finds, however, that LLM-generated responses do not reliably
+  attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably
   reproduce the attitudinal distributions of real populations and distort
   them in ways that remain poorly understood. This study investigates how
   LLMs represent specific, demographically defined population groups and
@@ -19,9 +18,7 @@ abstract: >
   assess how social groups defined by sex, age, education, race/ethnicity,
   income, and employment are represented by three leading LLMs, evaluated
   against these groups' responses to questions in ten high-quality surveys
-  covering the contemporary U.S. and Canada. We consider several aspects of
-  representation, including accurate reproduction of group-level positions
-  and between-group variation. Through experiments using persona prompting,
+  covering the contemporary U.S. and Canada. Through experiments using persona prompting,
   we find that the models' group-specific answers are less accurate than
   they would be by simply assigning every group the survey's average
   answer. Across all questions, models are less accurate for disadvantaged
