@@ -7,7 +7,7 @@ categories: [publication]
 authors: ["Neemias B. da Silva", "Martin Lukk", "Ali Sutani", "Abhishek Moturu", "Harris Yang", "Daniel Silver", "Matt Ratto", "Thiago H. Silva"]
 venue: "ICLR"
 forthcoming: true
-booktitle: "The Fifteenth International Conference on Learning Representations"
+booktitle: "International Conference on Learning Representations"
 proceedings: true
 year: 2027
 pub_project: algorithmic-fairness
@@ -39,7 +39,7 @@ abstract: >
   assessing proposed alignment methods.
 ---
 
-:tada: Accepted to the Fifteenth International Conference on Learning Representations (ICLR 2027).
+:tada: Accepted to the International Conference on Learning Representations (ICLR 2027).
 
 ::: {.abstract}
 {{< meta abstract >}}
