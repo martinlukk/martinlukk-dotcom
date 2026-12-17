@@ -1,0 +1,9 @@
+---
+title: "Received Postdoctoral Competitive Research Award, University of Toronto Scarborough"
+date: "2026-07-27"
+description: "Received a Postdoctoral Competitive Research Award from the University of Toronto Scarborough."
+categories: [recognition]
+hide_on_home: true
+---
+
+I received a $10,000 Postdoctoral Competitive Research Award from the University of Toronto Scarborough for my project "Generating a Worthy Cause: Automated Evaluations of Deservingness in Large Language Models."

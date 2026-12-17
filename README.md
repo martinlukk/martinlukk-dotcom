@@ -72,13 +72,16 @@ and matches the `[0-9]*` glob used by Research and Media listings.
 | Page | Source | Filter |
 |---|---|---|
 | `news/` (full News timeline) | `news/[0-9]*.qmd` | not `hide_in_news: true` |
-| `/` (home, recent News widget) | `news/[0-9]*.qmd` | not `hide_in_news`, top 4 by date |
+| `/` (home, recent News widget) | `news/[0-9]*.qmd` | not `hide_in_news` or `hide_on_home`, top 4 by date |
 | `research.qmd` (Research) | `news/[0-9]*.qmd` | `categories` includes `publication` |
 | `media/index.qmd` (Media) | `../news/[0-9]*.qmd` | `categories` includes `media` or `writing` |
 
 `hide_in_news: true` removes an entry from the News timeline and homepage
 widget but keeps it on Research/Media — for forthcoming preprints or
 backfilled older work that shouldn't pollute the chronological feed.
+
+`hide_on_home: true` removes an entry from the homepage widget only; it stays
+in the News timeline — for routine talks, small grants, and the like.
 
 ### Frontmatter, by category
 
@@ -90,6 +93,7 @@ title: "..."            # news-style headline ("X published in Y") for non-pubs;
 date: "YYYY-MM-DD"
 categories: [publication | talk | media | writing | recognition | milestone | appointment]
 hide_in_news: false     # optional; default false
+hide_on_home: false     # optional; default false
 ```
 
 **Publication** — add a publication-flavored detail-page rendering:

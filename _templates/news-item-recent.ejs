@@ -1,5 +1,5 @@
 <%
-var visible = items.filter(function(item) { return !item.hide_in_news; }).slice(0, 4);
+var visible = items.filter(function(item) { return !item.hide_in_news && !item.hide_on_home; }).slice(0, 4);
 %>
 <div class="news-list">
 <% visible.forEach(function(item) { %>
