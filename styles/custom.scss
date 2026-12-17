@@ -762,6 +762,14 @@ code {
   margin: 0 0 0.6rem;
 }
 
+// Homepage widget: pull the list up to the heading rule and drop Quarto's
+// listing padding, so the first and last items keep the same spacing as
+// the rows between them.
+#listing-news-recent {
+  margin-top: -0.8rem;   // cancels the h2 margin-bottom
+  padding-bottom: 0;
+}
+
 .news-item {
   display: grid;
   grid-template-columns: 6rem 1fr;
