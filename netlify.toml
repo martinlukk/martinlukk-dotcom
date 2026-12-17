@@ -32,6 +32,11 @@
   status = 301
 
 [[redirects]]
+  from = "/working-papers/2026-09-28-population-fidelity.html"
+  to   = "/news/2026-12-17-publication-population-fidelity-article.html"
+  status = 301
+
+[[redirects]]
   from = "/cv.html"
   to   = "/cv.pdf"
   status = 301

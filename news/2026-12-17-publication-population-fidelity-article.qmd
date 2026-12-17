@@ -1,11 +1,15 @@
 ---
 title: "Population Fidelity: Evaluating Population Representativeness in LLMs"
-subtitle: "arXiv, 2026"
-date: "2026-09-28"
-categories: [working-paper]
+subtitle: "*ICLR 2027*, forthcoming"
+news_title: '"Population Fidelity" accepted to *ICLR 2027*'
+date: "2026-12-17"
+categories: [publication]
 authors: ["Neemias B. da Silva", "Martin Lukk", "Ali Sutani", "Abhishek Moturu", "Harris Yang", "Daniel Silver", "Matt Ratto", "Thiago H. Silva"]
-venue: "arXiv"
-year: 2026
+venue: "ICLR"
+forthcoming: true
+booktitle: "The Fifteenth International Conference on Learning Representations"
+proceedings: true
+year: 2027
 pub_project: algorithmic-fairness
 preprint: "https://arxiv.org/abs/2609.36253"
 code: "https://github.com/CriticalMaking/LLM-population-fidelity"
@@ -34,6 +38,8 @@ abstract: >
   models for evaluating population fidelity across substantive domains and
   assessing proposed alignment methods.
 ---
+
+:tada: Accepted to the Fifteenth International Conference on Learning Representations (ICLR 2027).
 
 ::: {.abstract}
 {{< meta abstract >}}
